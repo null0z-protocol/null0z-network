@@ -8,6 +8,8 @@ This repository is a published copy. Development happens in
 [null0z-protocol/null0z](https://github.com/null0z-protocol/null0z), where issues and pull requests go; each
 release of Null0z publishes this copy and its crates together.
 
+Its crates build inside [null0z](https://github.com/null0z-protocol/null0z), where they come from, at the same paths: clone null0z and run `cargo build` there.
+
 ## Crates
 
 | Crate | What it is |
